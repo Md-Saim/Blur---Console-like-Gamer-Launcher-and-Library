@@ -1,0 +1,14 @@
+BLUR LAUNCHER - END USER LICENSE AGREEMENT
+
+Welcome to Blur Launcher!
+
+Blur is an ultra-premium, console-like game aggregator that unifies your Steam, Epic Games, and standalone libraries into one seamless cinematic experience. 
+
+This software is open-source and completely free to use.
+
+Developer: Md-Saim
+GitHub: https://github.com/Md-Saim/Blur---Console-like-Gamer-Launcher-and-Library
+
+By clicking "I Agree", you consent to the installation of Blur Launcher on your system.
+
+Enjoy the console experience on your PC!
